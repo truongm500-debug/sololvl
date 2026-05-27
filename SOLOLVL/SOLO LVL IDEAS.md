@@ -1,16 +1,12 @@
+# Solo LVL Ideas
 
-~~done~~
-==in progress==
-**not started**  
+**Legend:** ~~done~~ | ==in progress== | **not started**
 
+---
 
-- **Add old master who helps maybe in sleep maybe not. maybe multiple masters like kenichi lowkeyyyyy**
-
-- **link fitness app lowkey** 
-
-- **add punishment system if task is not done then lock out of device and add thing to do** 
-
-- ==daily task with set lowest and highest perameter making sure to hit all body and cardio== 
-
-- **set xp to correlate with the quest difficulty**
-- **fix ugly ass sprite**/ **make more handsome as he lvls up**
+- **Add old master who helps — maybe in sleep, maybe not. Maybe multiple masters like Kenichi**
+- **Link fitness app**
+- **Add punishment system: if task is not done, lock out of device and add a task to complete**
+- ==Daily task with set lowest and highest parameters, making sure to hit all body parts and cardio==
+- **Set XP to correlate with quest difficulty**
+- **Fix sprite / make more handsome as he levels up**
